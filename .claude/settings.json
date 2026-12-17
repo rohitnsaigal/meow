@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(g++ *)",
+      "Bash(clang++ *)",
+      "Bash(cmake *)",
+      "Bash(ctest *)",
+      "Bash(clang-format *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)"
+    ],
+    "deny": [
+      "Bash(git push *--force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * -f*)",
+      "Bash(git push *+*)",
+      "Bash(gh pr merge *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Read(**/.env*)",
+      "Read(~/.ssh/**)",
+      "Edit(/.claude/**)",
+      "Edit(/.github/**)",
+      "Edit(/CLAUDE.md)",
+      "Edit(**/CODEOWNERS)",
+      "Read(/build/**)",
+      "Read(/third_party/**)"
+    ]
+  },
+   "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": ["github.com", "api.github.com"],
+      "strictAllowlist": true
+    }
+  }
+}
