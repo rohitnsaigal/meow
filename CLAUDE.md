@@ -10,14 +10,17 @@ Read `CONTRIBUTING.md` for the full git workflow and PR rules. Don't duplicate i
 
 <!-- TODO: update as the project grows -->
 - `hello.cpp`: dev environment smoke test (placeholder)
+- `scripts/check.sh`: build + all tests; the single "is it working?" command
+- `.claude/hooks/`: agent guardrail hooks and their tests
 - `.github/`: PR template and CODEOWNERS
 - `.vscode/`: editor build and debug config
 
 ## Build and test
 
-<!-- TODO: replace once there's a real build system (e.g. CMake) -->
-- Build: `g++ -std=c++20 -g hello.cpp -o hello`
-- Test: none yet
+- Run `scripts/check.sh`. It builds the code and runs every test, including the hook tests.
+- Run it before saying a change is done. A hook also runs it automatically when you try to finish; if it fails, fix the failures before stopping.
+- C++ files are formatted automatically after each edit. Don't reformat by hand.
+- If a hook blocks an action ("Blocked by hook: …"), stop and ask me. Don't try another way around it.
 
 Run the build and tests before saying a change is done.
 
