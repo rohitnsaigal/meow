@@ -1,0 +1,7 @@
+# Default owner for everything
+*            @rohitnsaigal
+
+# Repo config, CI and agent instructions
+/.github/    @rohitnsaigal
+/.claude/    @rohitnsaigal
+/CLAUDE.md   @rohitnsaigal

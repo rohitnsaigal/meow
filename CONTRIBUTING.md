@@ -51,7 +51,7 @@ Keep each commit **small and focused**: one logical change per commit.
 ## Pull requests
 
 - **Title** includes the issue ID, for example `MM-165: Add CONTRIBUTING.md`.
-- **Description** includes `Fixes MM-<number>` so Linear closes the issue when the PR merges.
+- **Description** includes `Closes MM-<number>` so Linear closes the issue when the PR merges.
 - **Size:** under about 300 changed lines. Bigger changes get split into several PRs.
 - **CI must pass** before merging.
 - **Squash merge only.** Each PR becomes one commit on `main`, which keeps the history linear.
