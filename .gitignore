@@ -1,3 +1,30 @@
-.DS_Store
+# Build output
 build/
+compile_commands.json
+*.dSYM/
+
+# clangd index (created next to compile_commands.json)
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+
+# Editors
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Secrets and local-only settings
+.env
+.env.*
 .claude/settings.local.json
